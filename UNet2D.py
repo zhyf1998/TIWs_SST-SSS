@@ -97,7 +97,6 @@ class GeneratorLoss(nn.Module):
         self.mse_loss = nn.MSELoss()
 
     def forward(self, out_images, target_images):
-        # Image Loss
         image_loss = self.mse_loss(out_images, target_images)
         return image_loss
 

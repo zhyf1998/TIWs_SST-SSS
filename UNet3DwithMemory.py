@@ -243,7 +243,7 @@ class Down(nn.Module):
     def __init__(self, in_channels, out_channels, conv_kernel_size=3, pool_kernel_size=2, pool_stride=2):
         super().__init__()
         self.maxpool_conv = nn.Sequential(
-            nn.MaxPool3d(kernel_size=pool_kernel_size, stride=pool_stride),  # 根据字典配置池化的核大小和步幅
+            nn.MaxPool3d(kernel_size=pool_kernel_size, stride=pool_stride),
             DoubleConv(in_channels, in_channels, conv_kernel_size=conv_kernel_size, residual=True),
             DoubleConv(in_channels, out_channels, conv_kernel_size=conv_kernel_size),
         )
