@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TIWs_SST-SSS"
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Yinfei
+version: 1.0.0
+date-released: 2026-03-06
+abstract: "Code for training of tropical instability wave SST prediction using satellite SST and dynamic SSS constraints."
+license: MIT
+repository-code: "https://github.com/zhyf1998/TIWs_SST-SSS"
